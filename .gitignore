@@ -1,0 +1,13 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Rendered HTML (the .md renders on GitHub with figures)
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
