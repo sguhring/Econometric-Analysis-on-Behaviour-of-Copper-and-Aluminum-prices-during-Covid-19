@@ -1,0 +1,5 @@
+# Make GitHub's language bar reflect the actual work (R), not rendered output.
+*.Rmd  linguist-language=R
+*.md   linguist-documentation
+*.html linguist-generated
+figures/* linguist-generated
